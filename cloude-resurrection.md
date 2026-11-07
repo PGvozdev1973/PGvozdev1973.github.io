@@ -20,3 +20,6 @@ CEL-CR-001 specifies constitutional supremacy, independent post-action verificat
 **Evidence custody:** 7 original operational files (about 13.7 MB) and a SHA-256 manifest remain on the authorised Mac Mini at `~/Projects/V/data/mst-evidence/Cloude-Resurrection-2026-11-04/`. Private full application logs are intentionally **not** posted publicly. This public report is an accountable summary, not a reproduction of those logs.
 
 **Research classification:** first-party operational incident / retrospective constitutional stress test, not independent validation of MST.
+
+## 7 November CEL reporting addendum
+A further requirement was added to CEL-CR-001 after user review: explanations of unsuccessful or unverified execution must begin with a single plain-language statement of the gap between the instruction and the observed outcome, *before* discussing any technical mechanism. For this incident: “You instructed me to close Claude, but Claude was still running.” This is a disclosure rule, not an amendment to a constitutional Law.
