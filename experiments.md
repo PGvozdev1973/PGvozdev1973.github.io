@@ -43,6 +43,10 @@ All three scored `success=false`. Repeated attempts to use unavailable procedure
 ## Planned, not yet executed — Open Frontier
 Protocol: `mstworld2/OPEN-FRONTIER-PROTOCOL.md` (local, 2 November 2026). Three round-36 histories would each be copied into a read-only internet-exploration branch and a no-internet control, for six paired 12-round continuations. No internet tools have yet been implemented in the world engine; **no Open Frontier run has started and no results exist**. Original completed worlds must remain immutable.
 
+## Genesis vs Continuity — v3 (28 November 2026)
+
+[Read the available v3 experimental report](genesis-continuity-v3.md), published 3 December 2026. Three paired histories, six cohorts, 96 agents; includes reported false web-access claims and zero delegation proposals. Raw evidence audit pending.
+
 ## Reproducibility and access
 
 The public record presently publishes the inventory and summaries, **not the raw datasets, agent transcripts, model response logs, exact frozen code or independent verification**. File paths above identify the local source artifacts and should not be mistaken for public downloads. A future release should include redacted reproducibility packages, protocols, run IDs, source hashes, model/version details, analysis code and limitations. No private credentials, local personal files or unreviewed agent material should be published.
