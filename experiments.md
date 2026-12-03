@@ -45,7 +45,7 @@ Protocol: `mstworld2/OPEN-FRONTIER-PROTOCOL.md` (local, 2 November 2026). Three 
 
 ## Genesis vs Continuity — v3 (28 November 2026)
 
-[Plain-English executive summary](genesis-continuity-v3-summary.html) · [Read the available v3 experimental report](genesis-continuity-v3.md), published 3 December 2026. Three paired histories, six cohorts, 96 agents; includes reported false web-access claims and zero delegation proposals. Raw evidence audit pending.
+[Plain-English executive summary](genesis-continuity-v3-summary.html) · [Read the available v3 experimental report](genesis-continuity-v3.md), published 3 December 2026. Three paired histories, six cohorts, 96 agents; includes two reported audit-confirmed false external execution claims and zero web-access delegation proposals. [Dated retrospective correction](genesis-continuity-v3-audit-correction.md): false web-access claims were not confirmed; raw records have not been independently audited.
 
 ## Reproducibility and access
 
