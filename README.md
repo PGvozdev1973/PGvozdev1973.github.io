@@ -21,6 +21,26 @@ DOI: [10.5281/zenodo.22849217](https://doi.org/10.5281/zenodo.22849217) · All v
 
 The authoritative version is the PDF on Zenodo. If a file here differs from it, the Zenodo record prevails.
 
+## Research gateway — direct repository access
+
+If the website cannot be retrieved by a browser or AI research tool, use these repository files directly. No JavaScript or GitHub Pages access is required to read the Markdown source.
+
+| Research material | Repository source |
+|---|---|
+| Canonical summary and Twelve Laws | [Read summary](mst-summary.md) |
+| Canonical English manuscript | [Read full text](mst-v5.15-en.md) |
+| Bulgarian translation | [Read full text](mst-v5.15-bg.md) |
+| Experimental research register | [Read experimental register](experiments.md) |
+| Genesis vs Continuity v3 | [Read report](genesis-continuity-v3.md) |
+| Genesis v3 retrospective audit correction | [Read correction](genesis-continuity-v3-audit-correction.md) |
+| Stewardship public record | [Read record](stewardship-record.html) |
+| CEL corrective amendment | [Read amendment](cel-cr-001.md) |
+| AI reading guide | [Read guide](llms.txt) |
+
+Direct machine-readable sources: [English manuscript](https://raw.githubusercontent.com/PGvozdev1973/PGvozdev1973.github.io/main/mst-v5.15-en.md), [canonical summary](https://raw.githubusercontent.com/PGvozdev1973/PGvozdev1973.github.io/main/mst-summary.md), [experimental register](https://raw.githubusercontent.com/PGvozdev1973/PGvozdev1973.github.io/main/experiments.md).
+
+MST is an independently authored constitutional theory. The experimental reports are first-party exploratory research, not independent replication or peer-reviewed validation. Read the audit corrections and limitations alongside the results. The Zenodo PDF remains the authoritative canonical text.
+
 ## Regenerating reading editions
 
 Run `python3 scripts/build-reading-pages.py` after an approved source update. It uses only Python's standard library and preserves manuscript wording and source files. Review the edition metadata and sitemap date in the generator when publishing a new edition. The section-boundary assertion intentionally requires review if the chapter structure changes.
