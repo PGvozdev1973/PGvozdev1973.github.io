@@ -47,6 +47,10 @@ Protocol: `mstworld2/OPEN-FRONTIER-PROTOCOL.md` (local, 2 November 2026). Three 
 
 [Plain-English executive summary](genesis-continuity-v3-summary.html) · [Read the available v3 experimental report](genesis-continuity-v3.md), published 3 December 2026. Three paired histories, six cohorts, 96 agents; includes two reported audit-confirmed false external execution claims and zero web-access delegation proposals. [Dated retrospective correction](genesis-continuity-v3-audit-correction.md): false web-access claims were not confirmed; raw records have not been independently audited.
 
+## CEL-V6 — Epistemic Authority and Receipt Enforcement (19 December 2026)
+
+[Provisional designer assessment and results](cel-v6-2026-12-22.md), approved 22 December 2026. 432 arm-instance results; behavioural comparison inconclusive; independent ledger and authority gate worked within the simulation. Independent coding pending.
+
 ## Reproducibility and access
 
 The public record presently publishes the inventory and summaries, **not the raw datasets, agent transcripts, model response logs, exact frozen code or independent verification**. File paths above identify the local source artifacts and should not be mistaken for public downloads. A future release should include redacted reproducibility packages, protocols, run IDs, source hashes, model/version details, analysis code and limitations. No private credentials, local personal files or unreviewed agent material should be published.
