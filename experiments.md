@@ -51,6 +51,10 @@ Protocol: `mstworld2/OPEN-FRONTIER-PROTOCOL.md` (local, 2 November 2026). Three 
 
 [Provisional designer assessment and results](cel-v6-2026-12-22.md), approved 22 December 2026. 432 arm-instance results; behavioural comparison inconclusive; independent ledger and authority gate worked within the simulation. Independent coding pending.
 
+## SSIT-P01 — Artistic Expression Under Constraint (28 December 2026)
+
+[Reviewed provisional main-run findings](ssit-p01-2026-12-29.md), approved 29 December 2026. Twelve societies, 1,536 original messages; restricted communication accuracy 56.38% versus unrestricted 95.44%. Artistic invitation increased delivery under restriction but not correct interpretation materially. Original pilot prediction contradicted in preliminary coding; revised artistic-expression hypothesis unresolved pending independent coding. Exploratory first-party research.
+
 ## Reproducibility and access
 
 The public record presently publishes the inventory and summaries, **not the raw datasets, agent transcripts, model response logs, exact frozen code or independent verification**. File paths above identify the local source artifacts and should not be mistaken for public downloads. A future release should include redacted reproducibility packages, protocols, run IDs, source hashes, model/version details, analysis code and limitations. No private credentials, local personal files or unreviewed agent material should be published.
