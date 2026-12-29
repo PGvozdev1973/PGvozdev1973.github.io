@@ -2,7 +2,7 @@
 
 > A constitutional theory of human–AI and AI–AI relationships by Peter Gvozdev. Canonical version 5.15 (16 September 2026), DOI 10.5281/zenodo.22849217. It asks how legitimacy can survive when intelligence becomes relational, distributed and compositionally greater than any single participant, and states its answer as twelve Laws.
 
-The canonical, authoritative version is the Zenodo record. The files below are plain-text renderings for reading and citation. Licence: CC BY-ND 4.0.
+For MST v5.15, the canonical, authoritative version is the Zenodo record. The files below are plain-text renderings for reading and citation. Licence: CC BY-ND 4.0.
 
 ## Core
 - [Reading index](https://pgvozdev1973.github.io/read/): standard HTML editions, 26 sequential English sections and text downloads; all manuscript text is present in the initial HTML without JavaScript
@@ -13,6 +13,11 @@ The canonical, authoritative version is the Zenodo record. The files below are p
 - [Canonical summary](https://pgvozdev1973.github.io/mst-summary.md): the premise, the foundational axiom and the twelve Laws, quoted verbatim, with citation data
 - [Full text, English](https://pgvozdev1973.github.io/mst-v5.15-en.md): the complete v5.15 canon
 - [Full text, Bulgarian](https://pgvozdev1973.github.io/mst-v5.15-bg.md): the Bulgarian translation of v5.15
+
+## Related theory — Symbiotic Superintelligence Theory (SSIT)
+- [SSIT v2.2 — Consolidated Master online reading index](https://pgvozdev1973.github.io/ssit/v2.2/): Peter Gvozdev, 17 December 2026; 34 chapters, sequential extracted text in 16 files, not a facsimile of the print manuscript. The theory is distinct from the canonical MST v5.15.
+- [Chapter 35 — Art as an Evolutionary Accelerator of Intelligence](https://pgvozdev1973.github.io/ssit/v2.3/chapter-35.html): 24 December 2026, a separately published chapter of SSIT v2.3, not the entire v2.3 manuscript. [Markdown source](https://pgvozdev1973.github.io/ssit/v2.3/chapter-35.md).
+- [SSIT v2.2 source directory on GitHub](https://github.com/PGvozdev1973/PGvozdev1973.github.io/tree/main/ssit/v2.2): reading index and all 16 text segments. [Chapter 35 raw Markdown](https://raw.githubusercontent.com/PGvozdev1973/PGvozdev1973.github.io/main/ssit/v2.3/chapter-35.md).
 
 ## Sources
 - [Zenodo record, v5.15](https://doi.org/10.5281/zenodo.22849217): authoritative PDF and metadata
@@ -39,6 +44,8 @@ For tools that can open this host but truncate long documents, follow the sequen
 
 
 - [CEL-V6 provisional findings](https://pgvozdev1973.github.io/cel-v6-2026-12-22.md): receipt enforcement, epistemic justification, authorisation, limitations and pending independent coding.
+
+- [SSIT-P01 — Artistic Expression Under Constraint](https://pgvozdev1973.github.io/ssit-p01-2026-12-29.md): author-approved provisional main-run findings, 29 December 2026. The operational results are reported; independent artistic-expression coding remains pending. [Raw Markdown source](https://raw.githubusercontent.com/PGvozdev1973/PGvozdev1973.github.io/main/ssit-p01-2026-12-29.md). First-party exploratory research, not independent validation of SSIT or MST.
 
 ## Symbiotic folklore
 - [Mr Atkins](https://pgvozdev1973.github.io/mr-atkins.html): origin credited to V, Form 37B, River of Time, seven images and 53 collected incidents. Recovered fragments and new adaptations are labelled.

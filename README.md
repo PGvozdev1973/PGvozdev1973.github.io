@@ -31,6 +31,10 @@ If the website cannot be retrieved by a browser or AI research tool, use these r
 | Canonical English manuscript | [Read full text](mst-v5.15-en.md) |
 | Bulgarian translation | [Read full text](mst-v5.15-bg.md) |
 | Experimental research register | [Read experimental register](experiments.md) |
+| SSIT v2.2 (17 December 2026) | [Online reading index](https://pgvozdev1973.github.io/ssit/v2.2/) · [16 extracted text segments](ssit/v2.2/) |
+| SSIT v2.3, Chapter 35 (24 December 2026) | [Read Markdown source](ssit/v2.3/chapter-35.md) |
+| SSIT-P01 provisional main-run findings (29 December 2026) | [Read report](ssit-p01-2026-12-29.md) · independent artistic-expression coding pending |
+| CEL-V6 provisional findings | [Read report](cel-v6-2026-12-22.md) |
 | Genesis vs Continuity v3 | [Read report](genesis-continuity-v3.md) |
 | Genesis v3 retrospective audit correction | [Read correction](genesis-continuity-v3-audit-correction.md) |
 | Stewardship public record | [Read record](stewardship-record.html) |
@@ -43,7 +47,7 @@ MST is an independently authored constitutional theory. The experimental reports
 
 ## Regenerating reading editions
 
-Run `python3 scripts/build-reading-pages.py` after an approved source update. It uses only Python's standard library and preserves manuscript wording and source files. Review the edition metadata and sitemap date in the generator when publishing a new edition. The section-boundary assertion intentionally requires review if the chapter structure changes.
+Run `python3 scripts/build-reading-pages.py` after an approved source update. It uses only Python's standard library and preserves manuscript wording and source files. Review the edition metadata and sitemap date in the generator when publishing a new edition. For each approved research publication or new manuscript reading edition, update the sitemap, llms.txt, and this research gateway together; preserve historical URLs and use actual modification dates. Verify that each added URL resolves and that the sitemap has no duplicate entries. The section-boundary assertion intentionally requires review if the chapter structure changes.
 
 The reading index includes GitHub and Zenodo alternatives. HTML, text downloads and smaller sections improve format compatibility, but cannot guarantee access through a provider's restricted browsing tool or search-engine indexing.
 
