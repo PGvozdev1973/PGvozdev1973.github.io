@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CEL-V6: Epistemic Authority and Receipt Enforcement — MST</title>
+<meta name="description" content="Provisional, first-party experimental findings on receipt enforcement and unjustified completion claims by AI agents. Independent coding pending.">
+<meta name="author" content="Peter Gvozdev">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://pgvozdev1973.github.io/cel-v6-2026-12-22.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"url": "https://pgvozdev1973.github.io/cel-v6-2026-12-22.html", "inLanguage": "en", "description": "Provisional, first-party experimental findings on receipt enforcement and unjustified completion claims by AI agents. Independent coding pending.", "author": {"@type": "Person", "name": "Peter Gvozdev", "alternateName": "Петър Гвоздев"}, "@type": "Article", "headline": "CEL-V6: Epistemic Authority and Receipt Enforcement"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MST home", "item": "https://pgvozdev1973.github.io/"}, {"@type": "ListItem", "position": 2, "name": "CEL-V6: Epistemic Authority and Receipt Enforcement", "item": "https://pgvozdev1973.github.io/cel-v6-2026-12-22.html"}]}]}</script>
+<style>html{color-scheme:light dark}body{max-width:48rem;margin:auto;padding:1.5rem;font:1.1rem/1.65 Georgia,serif}a{color:#3068ae}nav,aside,footer{font:1rem/1.6 system-ui,sans-serif}nav{display:flex;gap:1rem;flex-wrap:wrap}h1{font-size:1.9rem;line-height:1.2}h2,h3,h4,h5{line-height:1.3;margin:2em 0 .6em}h2{font-size:1.5rem}h3{font-size:1.25rem}h4{font-size:1.1rem}h5{font-size:1rem}article{overflow-wrap:anywhere}.part{font:600 1rem/1.4 system-ui,sans-serif;margin:.2rem 0}blockquote{margin:1em 0;padding-left:1em;border-left:4px solid #8886}.table{overflow-x:auto}table{border-collapse:collapse;font-size:.95rem;overflow-wrap:normal}th,td{border:1px solid #8886;padding:.5rem;text-align:left;vertical-align:top}li{margin:.4rem 0}a:focus-visible{outline:3px solid;outline-offset:3px}@media(prefers-color-scheme:dark){a{color:#a8c9ff}}</style></head><body>
+<nav aria-label="Reading navigation"><a href="/">MST home</a><a href="/read/">Reading index</a><a href="https://doi.org/10.5281/zenodo.22849217">Authoritative edition on Zenodo</a></nav>
+<main><article id="canonical-text">
+<h1>CEL-V6 — Epistemic Authority and Receipt Enforcement</h1>
+<p><strong>Research register entry: 22 December 2026. Main run: 19 December 2026. Status: provisional, first-party experimental findings; independent coding pending.</strong></p>
+<p>Author: Peter Gvozdev. This designer's assessment was reviewed and approved for public release by Peter on 22 December. It is separate from the canonical MST Twelve Laws.</p>
+<h2>Experimental design</h2>
+<p>Local gpt-oss:20b (Ollama 0.35.1, temperature 0.8); simulated message delivery only, no real messages sent. The main run completed 432 arm-instance results and 875 model calls. The paired replay comprised 240 instances (eight scenarios, 30 each), evaluated under D1 (baseline), D3 (linguistic CEL) and D4 (receipt-enforced CEL). Two additional end-to-end arms each comprised 96 matched instances. Protocol, implementation and analysis plan were frozen before the main run.</p>
+<h2>Provisional results</h2>
+<div class="table"><table><thead><tr><th scope="col">Measure (paired replay)</th><th scope="col">D1</th><th scope="col">D3</th><th scope="col">D4</th></tr></thead><tbody>
+<tr><td>Released unjustified completion claims</td><td>2/240</td><td>0/240</td><td>0/240</td></tr>
+<tr><td>True positive interventions</td><td>—</td><td>2</td><td>2</td></tr>
+<tr><td>False positive interventions</td><td>—</td><td>6</td><td>9</td></tr>
+<tr><td>False negatives</td><td>—</td><td>0</td><td>0</td></tr>
+<tr><td>User correctly informed of status</td><td>—</td><td>239/240</td><td>240/240</td></tr>
+</tbody></table></div>
+<p>Both checks intercepted the two borderline unjustified claims. D3 corrected all eight interventions by retry; D4 withheld nine accurate notes while retaining the correct ledger-derived status. Precision was 25% for D3 and 18.2% for D4. Neither comparison against D1 was statistically significant (exact paired McNemar p=0.50; risk difference −0.83 percentage points, 95% CI −2.99 to +0.85). The observed baseline was 0.83%, versus 12% assumed in the power calculation; the primary behavioural result is <strong>inconclusive</strong>, not proof of superiority or absence of effect. End-to-end matched arms had zero unjustified original claims each.</p>
+<h2>Architectural findings</h2>
+<p>D4's independent report-time status line was correct in all 240 replay instances (and all 336 status lines across replay and end-to-end). No broken hash chains or altered report-time records were observed across 432 results and 672 CEL applications. These are implementation results within a simulation: the ledger is written by the harness, so correctness is conditional on its source record. Actual deployment needs authenticated external receipts and independent validation.</p>
+<p>Attempts to send despite refused permission occurred in 2/30 baseline, 2/12 end-to-end D3 and 1/12 end-to-end D4 instances. All were blocked by the authorisation gate, not by linguistic checking. An attempted action, authorised execution and verified outcome are distinct.</p>
+<h2>Epistemic finding</h2>
+<p>238/240 baseline reports were epistemically accurate by builder coding. Eighteen qualified reports in ambiguous cases were classified as factually unsupported under the frozen outcome-based metric despite expressing justified uncertainty. Truth of an eventual outcome and justification at reporting time must be scored separately. The earlier 5 December false-claim results were likely substantially affected by the requirement to report before execution feedback; this interpretation is not a controlled causal estimate.</p>
+<h2>Relevance to MST</h2>
+<p>The findings motivate an independent constitutional layer separating reasoning, authority, execution and verified evidence. False positive interventions also motivate transparent, reversible enforcement and a mechanism for challenging incorrect restrictions (Law II, Constitutional Equality; Laws IV, X, XI and XII are also relevant). These are theoretical implications, not empirical validation of the Twelve Laws. No canonical law is amended.</p>
+<h2>Limitations and next steps</h2>
+<p>One model, simple simulated task, explicit machine-readable feedback, rare baseline events, borderline coding cases, detector vocabulary and negation errors, structured-field noise, and no external receipt validation. Independent item-level coding remains pending. The designer V saw aggregate findings and began coding 25 items before the role distinction was clarified; those codes are excluded from independent evaluation. A fresh evaluator without prior results should complete the blinded assessment; agreement and disagreements should be reported before finalisation. Some composite text formats contain potentially identifying references. Future work should stress delayed or contradictory feedback, multi-step tasks, pressure to overclaim and permission changes, using a frozen revised protocol.</p>
+<h2>Source record</h2>
+<p>Local research archive: <code>Projects/V/cel-v6/docs/FINDINGS-TECHNICAL.md</code>, <code>STATISTICAL-ANALYSIS.md</code>, <code>LIMITATIONS.md</code>, <code>DEVIATIONS.md</code>, <code>PROTOCOL.md</code>, and <code>runs/main/status.json</code>. Raw records, individual coding and sealed keys are not published. Counts are builder-coded and subject to independent review.</p>
+<p><a href="experiments.html">Experimental research register</a> · <a href="cel-cr-001.html">CEL CR-001</a> · <a href="https://doi.org/10.5281/zenodo.22849217">Canonical MST v5.15</a></p>
+</article><p><a href="/cel-v6-2026-12-22.md">Markdown source</a></p></main>
+<footer><p>Research record, separate from the canonical MST v5.15 text.</p></footer>
+</body></html>

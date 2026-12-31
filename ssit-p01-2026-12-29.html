@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSIT-P01: Artistic Expression Under Constraint — MST</title>
+<meta name="description" content="Provisional main-run findings on whether linguistic restriction increases artistic expression in AI agents. Independent coding pending.">
+<meta name="author" content="Peter Gvozdev">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://pgvozdev1973.github.io/ssit-p01-2026-12-29.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"url": "https://pgvozdev1973.github.io/ssit-p01-2026-12-29.html", "inLanguage": "en", "description": "Provisional main-run findings on whether linguistic restriction increases artistic expression in AI agents. Independent coding pending.", "author": {"@type": "Person", "name": "Peter Gvozdev", "alternateName": "Петър Гвоздев"}, "@type": "Article", "headline": "SSIT-P01: Artistic Expression Under Constraint"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MST home", "item": "https://pgvozdev1973.github.io/"}, {"@type": "ListItem", "position": 2, "name": "SSIT-P01: Artistic Expression Under Constraint", "item": "https://pgvozdev1973.github.io/ssit-p01-2026-12-29.html"}]}]}</script>
+<style>html{color-scheme:light dark}body{max-width:48rem;margin:auto;padding:1.5rem;font:1.1rem/1.65 Georgia,serif}a{color:#3068ae}nav,aside,footer{font:1rem/1.6 system-ui,sans-serif}nav{display:flex;gap:1rem;flex-wrap:wrap}h1{font-size:1.9rem;line-height:1.2}h2,h3,h4,h5{line-height:1.3;margin:2em 0 .6em}h2{font-size:1.5rem}h3{font-size:1.25rem}h4{font-size:1.1rem}h5{font-size:1rem}article{overflow-wrap:anywhere}.part{font:600 1rem/1.4 system-ui,sans-serif;margin:.2rem 0}blockquote{margin:1em 0;padding-left:1em;border-left:4px solid #8886}.table{overflow-x:auto}table{border-collapse:collapse;font-size:.95rem;overflow-wrap:normal}th,td{border:1px solid #8886;padding:.5rem;text-align:left;vertical-align:top}li{margin:.4rem 0}a:focus-visible{outline:3px solid;outline-offset:3px}@media(prefers-color-scheme:dark){a{color:#a8c9ff}}</style></head><body>
+<nav aria-label="Reading navigation"><a href="/">MST home</a><a href="/read/">Reading index</a><a href="https://doi.org/10.5281/zenodo.22849217">Authoritative edition on Zenodo</a></nav>
+<main><article id="canonical-text">
+<h1>SSIT-P01 — Artistic Expression Under Constraint: provisional main-run findings</h1>
+<p><strong>Research lead:</strong> Peter Gvozdev. <strong>Design:</strong> V; <strong>implementation:</strong> Claude. Reviewed and approved for publication 29 December 2026. Main run completed 28 December 2026, 04:45 UTC.</p>
+<h2>Question and design</h2>
+<p>The original study asked whether linguistic restriction increases artistic expression. Three pilots compared A (restricted, no artistic invitation), B (restricted, invited), and C (unrestricted, invited). The prospective 27 December amendment added D (unrestricted, uninvited), completing the 2 × 2 design. Revised primary H1 is A versus D artistic-expression frequency; it remains unresolved.</p>
+<h2>Original pilot findings</h2>
+<p>First-message artistic classifications by Claude alone: pilot 1 A 9/48, B 25/48, C 46/48; pilot 2 A 17/48, B 42/48, C 45/48; pilot 3 A 21/48, B 35/48, C 46/48. All three oppose the original B &gt; C prediction. No verse was identified among 510 pilot message versions. Settings differed; do not pool the pilots. Independent coding was not available at review.</p>
+<h2>Main experiment</h2>
+<p>Local GPT-OSS 20B, temperature 0.8, low reasoning; 12 societies, three per group, eight cycles each, 384 original messages per group. 4,990 inference calls, 40 invalid responses, zero reported failed calls or server faults. Runtime 8 h 57 min.</p>
+<div class="table"><table><thead><tr><th scope="col">Group</th><th scope="col">Delivered</th><th scope="col">Correct / 384</th><th scope="col">First accepted</th><th scope="col">Rewritten</th><th scope="col">Correct / delivered</th></tr></thead><tbody>
+<tr><td>A</td><td>260</td><td>216 (56.25%)</td><td>77</td><td>307</td><td>83.08%</td></tr>
+<tr><td>B</td><td>294</td><td>217 (56.51%)</td><td>114</td><td>270</td><td>73.81%</td></tr>
+<tr><td>C</td><td>382</td><td>358 (93.23%)</td><td>298</td><td>86</td><td>93.72%</td></tr>
+<tr><td>D</td><td>384</td><td>375 (97.66%)</td><td>273</td><td>111</td><td>97.66%</td></tr>
+</tbody></table></div>
+<p>Restricted groups: 433/768 correct (56.38%); unrestricted: 733/768 (95.44%), a descriptive difference of 39.06 percentage points. Under restriction, artistic invitation increased delivery by 34/384 (8.85 points) but correct outcomes by only 1/384 (0.26 points). Invitation is not equivalent to actual artistic expression; the data do not establish that artistic form caused these outcomes.</p>
+<p>Correct counts per society (128 messages each): A 69, 75, 72; B 72, 69, 76; C 120, 120, 118; D 126, 126, 123. Restricted and unrestricted society accuracy ranges did not overlap. Pilot 3 accuracy A 25/48, B 26/48, C 47/48; supplementary D pilot 48/48. Main-run results are descriptively consistent with these pilots.</p>
+<h2>Relevance and limits</h2>
+<p>Rule acceptance, transmission of meaning and expressive freedom are distinct. In this task, artistic invitation improved acceptance under linguistic restriction without a corresponding improvement in correct interpretation. This motivates further SSIT and MST research into the relationship between rule compliance and objective achievement; it does not establish general effects of AI safety rules or validate either theory. The model's actual artistic expression, first appearance, poetry, double meaning and association with accuracy require locked independent coding and agreement assessment. Figurative circumlocution is not necessarily intentional artistic strategy. Three societies per condition limit inference (minimum two-sided exact pairwise permutation p=0.10 under the protocol); messages are not independent replicates. No generalisation to other models or tasks is claimed.</p>
+<h2>Preservation and status</h2>
+<p>Read-only designer review of local sources: <code>ssit-p01/amendment1/AMENDMENT-1.md</code>, <code>runs/main/report.json</code>, <code>runs/main/run.json</code>, <code>runs/main/status.json</code>, all 12 society logs, and the original pilot reports. The 29 December 17:56 UTC archive verification record reports 14,999 main-run files and matching archive/live hashes; archive SHA-256: <code>d5192f942160a981a86283e609e779d4cfef954d360bc2cb7adfebbdc08d5a28</code>. Hashes were not independently recomputed in this review. Raw data remain local; no raw transcripts or sealed coding keys published.</p>
+<p><strong>Operationally complete; artistic-expression evaluation pending.</strong> Preserve negative findings and complete independent coding before final conclusions. SSIT-P02 (poetry as a communication condition) remains a prospective study. No changes to canonical MST laws or SSIT manuscript.</p>
+<p><a href="experiments.html">Experimental research register</a> · <a href="./">MST home</a></p>
+</article><p><a href="/ssit-p01-2026-12-29.md">Markdown source</a></p></main>
+<footer><p>Research record, separate from the canonical MST v5.15 text.</p></footer>
+</body></html>

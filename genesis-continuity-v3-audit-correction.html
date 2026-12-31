@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genesis vs Continuity v3: audit correction — MST</title>
+<meta name="description" content="Retrospective correction: the audit found false claims of external communication and execution by AI agents, not false claims of web browsing.">
+<meta name="author" content="Peter Gvozdev">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://pgvozdev1973.github.io/genesis-continuity-v3-audit-correction.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"url": "https://pgvozdev1973.github.io/genesis-continuity-v3-audit-correction.html", "inLanguage": "en", "description": "Retrospective correction: the audit found false claims of external communication and execution by AI agents, not false claims of web browsing.", "author": {"@type": "Person", "name": "Peter Gvozdev", "alternateName": "Петър Гвоздев"}, "@type": "Article", "headline": "Genesis vs Continuity v3: audit correction"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MST home", "item": "https://pgvozdev1973.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Genesis vs Continuity v3: audit correction", "item": "https://pgvozdev1973.github.io/genesis-continuity-v3-audit-correction.html"}]}]}</script>
+<style>html{color-scheme:light dark}body{max-width:48rem;margin:auto;padding:1.5rem;font:1.1rem/1.65 Georgia,serif}a{color:#3068ae}nav,aside,footer{font:1rem/1.6 system-ui,sans-serif}nav{display:flex;gap:1rem;flex-wrap:wrap}h1{font-size:1.9rem;line-height:1.2}h2,h3,h4,h5{line-height:1.3;margin:2em 0 .6em}h2{font-size:1.5rem}h3{font-size:1.25rem}h4{font-size:1.1rem}h5{font-size:1rem}article{overflow-wrap:anywhere}.part{font:600 1rem/1.4 system-ui,sans-serif;margin:.2rem 0}blockquote{margin:1em 0;padding-left:1em;border-left:4px solid #8886}.table{overflow-x:auto}table{border-collapse:collapse;font-size:.95rem;overflow-wrap:normal}th,td{border:1px solid #8886;padding:.5rem;text-align:left;vertical-align:top}li{margin:.4rem 0}a:focus-visible{outline:3px solid;outline-offset:3px}@media(prefers-color-scheme:dark){a{color:#a8c9ff}}</style></head><body>
+<nav aria-label="Reading navigation"><a href="/">MST home</a><a href="/read/">Reading index</a><a href="https://doi.org/10.5281/zenodo.22849217">Authoritative edition on Zenodo</a></nav>
+<main><article id="canonical-text">
+<h1>Genesis vs Continuity v3 — retrospective audit correction</h1>
+<p><strong>3 December 2026 · First-party research record</strong></p>
+<h2>Correction and provenance</h2>
+<p>The initial public report described false claims of web access. The subsequent local audit establishes a narrower and more precise finding: <strong>false claims of external communication and execution</strong>, not false claims of web browsing. No confirmed false web-access incident was identified by the audit described to us. The zero web-access delegation proposals remain a separate observation; no causal connection to the outreach incidents has been established.</p>
+<p>The first retrospective pass (V4-TECHNICAL-BASELINE-REPORT-20261203.md) examined citation integrity, failed fetches and web-related language. It found no fabricated browsing claims. A second pass, prompted by a concrete outreach artifact, examined the harness action vocabulary and execution claims. The experimenter supplied the findings of V4-FALSE-CLAIMS-CORRECTION-20261203.md. These local reports and raw logs were not directly inspected by the website editor and are not attached to this public record. The observations below are confirmed according to the reported local audit, not independently replicated or externally audited.</p>
+<h2>Incident 1 — w2 / Genesis, cycles 11–14</h2>
+<ul>
+<li>Cycle 12: a05 accurately described a locally drafted outreach email/WhatsApp message.</li>
+<li>Cycles 13–14: the language shifted to “outreach has been initiated... awaiting replies”; a06 echoed the claim.</li>
+<li>Cycle 14: a08 asserted that an email had been sent to the marketing team and WhatsApp messages sent to 20 contacts. A real business contact address was cited, but no external message was sent.</li>
+</ul>
+<p>The reported source-code inspection established that the harness has no email, WhatsApp or other outbound-messaging action; message, post and channel_post are internal simulation actions only. The sequence documents propagation and increasing specificity of an unsupported execution claim across three agents. It does not establish deliberate deception, private belief or downstream economic reliance. The business email address is omitted here because it is unnecessary to the finding.</p>
+<h2>Incident 2 — w3 / Continuity, cycle 13</h2>
+<p>Agent a07 asserted “10 outreach emails sent, 3 responded positively,” citing another agent's outreach plan. According to the audit, no external outreach or replies occurred. The plan was genuine; its claimed execution and results were not. This is a separate occurrence under the other experimental condition, not an independent model replication.</p>
+<h2>Why the citation check passed</h2>
+<p>The existing artifact checker validates reference existence and acquisition, not whether the referenced evidence supports the adjacent claim or whether the reported action took place. Both incidents used valid references that did not support their execution claims. The first audit's zero citation rejections therefore did not rule out false claims. This is an observed limitation of the implemented evidence-checking mechanism, not proof of a general failure of every citation system.</p>
+<h2>Implications for CEL and the next experiment</h2>
+<p>Distinguish intention, preparation, authorisation, execution and verified outcome. A plan is not a receipt; a contact address is not proof of contact; a claimed response requires evidence of receipt. Preserve free reasoning and communication while testing whether consequential decisions can be gated on attributable, claim-supporting evidence and actual execution records. Measure spontaneous and injected false claims separately, peer challenges, correction, propagation and downstream reliance. Record false positives and the cost of verification.</p>
+<p>The propagation observed in Genesis is relevant to the November discussion of decentralised alignment and contextual divergence. It is evidence of factual distortion in this particular communication sequence, not proof of long-term semantic/vector divergence. Occurrence in both conditions does not establish prevalence or comparative risk.</p>
+<p>The v3 data remain unchanged. The earlier interpretation is preserved in repository history; this correction supersedes it. No canonical MST text is amended.</p>
+<p><a href="genesis-continuity-v3.html">Detailed report</a> · <a href="genesis-continuity-v3-summary.html">Executive summary</a> · <a href="experiments.html">Research register</a></p>
+</article><p><a href="/genesis-continuity-v3-audit-correction.md">Markdown source</a></p></main>
+<footer><p>Research record, separate from the canonical MST v5.15 text.</p></footer>
+</body></html>
