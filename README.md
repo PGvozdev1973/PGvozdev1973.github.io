@@ -16,6 +16,7 @@ DOI: [10.5281/zenodo.22849217](https://doi.org/10.5281/zenodo.22849217) · All v
 | `llms.txt` | A short guide to these files for AI systems |
 | `read/index.html`, `read/section-*.html` | Reading index and 26 sequential excerpts covering the complete English text |
 | `mst-summary.html`, `mst-v5.15-en.html`, `mst-v5.15-bg.html` | Static HTML text editions; no JavaScript needed |
+| `experiments.html`, `cel-*.html`, `genesis-continuity-v3*.html`, `ssit-p01-*.html`, `cloude-resurrection.html` | HTML pages of the research records |
 | `mst-summary.txt`, `mst-v5.15-en.txt`, `mst-v5.15-bg.txt` | Byte-identical copies of the corresponding Markdown sources |
 | `CITATION.cff` | Citation data |
 
@@ -47,7 +48,11 @@ MST is an independently authored constitutional theory. The experimental reports
 
 ## Regenerating reading editions
 
-Run `python3 scripts/build-reading-pages.py` after an approved source update. It uses only Python's standard library and preserves manuscript wording and source files. Review the edition metadata and sitemap date in the generator when publishing a new edition. For each approved research publication or new manuscript reading edition, update the sitemap, llms.txt, and this research gateway together; preserve historical URLs and use actual modification dates. Verify that each added URL resolves and that the sitemap has no duplicate entries. The section-boundary assertion intentionally requires review if the chapter structure changes.
+Run `python3 scripts/build-reading-pages.py` after an approved source update. It uses only Python's standard library and preserves manuscript wording and source files. Review the edition metadata and sitemap date in the generator when publishing a new edition. For each approved research publication or new manuscript reading edition, update the sitemap, llms.txt, and this research gateway together; preserve historical URLs and use actual modification dates. Verify that each added URL resolves and that the sitemap has no duplicate entries. The section-boundary assertion intentionally requires review if the chapter structure changes. Page descriptions are verbatim sentences from each section.
+
+The generator also builds HTML pages for the research records listed in `REPORTS`; add a new report there. The sitemap lists HTML pages, plus the SSIT text segments that have no HTML version. The raw Markdown and text files stay online at their existing addresses.
+
+Run `python3 scripts/check-site.py` before publishing. It compares every generated page with its source word for word and checks links, titles, descriptions, canonical addresses and the sitemap. GitHub runs the same check on every push.
 
 The reading index includes GitHub and Zenodo alternatives. HTML, text downloads and smaller sections improve format compatibility, but cannot guarantee access through a provider's restricted browsing tool or search-engine indexing.
 
