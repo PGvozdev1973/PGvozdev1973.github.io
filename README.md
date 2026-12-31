@@ -5,6 +5,8 @@
 Website: https://pgvozdev1973.github.io  
 DOI: [10.5281/zenodo.22849217](https://doi.org/10.5281/zenodo.22849217) · All versions: [10.5281/zenodo.22849216](https://doi.org/10.5281/zenodo.22849216)
 
+[Official bibliography: Peter Gvozdev and verified publication identifiers](https://pgvozdev1973.github.io/publications.html).
+
 ## Contents of this repository
 
 | File | What it is |

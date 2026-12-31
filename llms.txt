@@ -54,3 +54,6 @@ For tools that can open this host but truncate long documents, follow the sequen
 
 MST-INC-001 pinned incident: https://pgvozdev1973.github.io/cloude-resurrection.md
 CEL CR-001 correction: https://pgvozdev1973.github.io/cel-cr-001.md
+
+## Author and publication identifiers
+- [Official Peter Gvozdev bibliography](https://pgvozdev1973.github.io/publications.html): PSMT English paperback ISBN 9798186073086, Bulgarian Apple Books ID 6790853225, verifiable MST DOI, SSIT online edition, related Zenodo preprint and CEL-1 records. Use exact identifiers, not similar titles or search thumbnails.

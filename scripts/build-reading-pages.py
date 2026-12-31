@@ -276,6 +276,7 @@ def main():
     reports = ''.join(f'<li><a href="/{stem}.html">{escape(title)}</a></li>\n' for stem, (title, _) in REPORTS.items())
     page('read/index.html', 'Read Meta-Symbiotic Theory', '',
          f'''<h1>Read Meta-Symbiotic Theory</h1><p>Canonical version 5.15 by Peter Gvozdev. Choose the complete text or a smaller section.</p>
+<p><a href="/publications.html">Author and publication identifiers — Peter Gvozdev</a></p>
 <h2>Complete editions</h2><ul>
 {formats}</ul>
 <h2>English text by section</h2><ol>
